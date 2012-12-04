@@ -40,36 +40,28 @@ each different steps. currently, we will have at least 5 steps as below
 - markdown (structured data)
 - json 
 
-### todo
+#### todo
 to use named capture variable in regex string.
 - for javascript, need to use http://xregexp.com/.
 
-## example 
+#### example 
 
 ```
+# * 結構說明
+# 
+# 群組
+#    規則名稱
+#       Regex 字串
+---
 common:
-  conversationline:
+  conversationline: # 主席: 發言內容
     regex: |
-      ^([^：]{2,10})：(.*)
-    formater:
-      - full
-      - speaker
-      - content
+      ^(?<speaker>[^：]{2,10})：(?<content>.*)
 header:
-  title:
-    regex: |
-      立法院第(\S+)屆第(\S+)會期第(\S+?)次(?:臨時會第(\S+)次)?會議紀錄
-    formater:
-      - full
-      - ad
-      - session
-      - sitting
-  chairman:
-    regex: |
-      主\s*席\s+(.*)$
-    formater:
-      - full
-      - chairman
+  title: # 公報標題
+    regex: | 
+      立法院第(?<ad>\S+)屆第(?<session>\S+)會期第(?<sitting>\S+?)次(?<extra>?:臨時會第(\S+)次)?會議紀錄
+
 ```
 
 ## 委員基本資料
