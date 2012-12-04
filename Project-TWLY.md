@@ -40,6 +40,10 @@ each different steps. currently, we will have at least 5 steps as below
 - markdown (structured data)
 - json 
 
+### todo
+to use named capture variable in regex string.
+- for javascript, need to use http://xregexp.com/.
+
 ## example 
 
 ```
