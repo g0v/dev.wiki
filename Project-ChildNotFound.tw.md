@@ -22,7 +22,7 @@ Trello board
 # About this project
 
 Project Name
-* ChildNotFound.tw 失蹤兒童開放資料平台計畫
+* ChildNotFound.tw 失蹤兒少開放資料平台計畫
 
 Advisor
 * 中央研究院資訊科學研究所蕭景燈博士
