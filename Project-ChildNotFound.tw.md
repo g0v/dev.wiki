@@ -47,4 +47,4 @@ Inspired by
 * http://www.childnotfound.com/
 
 Authorized data source
-* http://www.missingkids.org.tw/ （感謝失蹤兒童少年資料管理中心許組長的大力支持，提供資料使用授權）
+* http://www.missingkids.org.tw/ （感謝失蹤兒童少年資料管理中心許慶玲組長的大力支持及鼓勵，提供資料使用授權）
