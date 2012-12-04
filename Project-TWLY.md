@@ -6,6 +6,11 @@
 之後再做Structure Parse 轉成 markdown, 最後再針對 markdown做 Semantic
 分析產生成 json。
 
+成員
+- cloak
+- kcwu
+- hychen
+
 聯絡方式:
 - IRC #g0v.tw on freenode.net
 
