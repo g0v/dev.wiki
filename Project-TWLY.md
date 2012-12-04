@@ -6,6 +6,10 @@
 之後再做Structure Parse 轉成 markdown, 最後再針對 markdown做 Semantic
 分析產生成 json。
 
+提供 API, 院會紀錄/委員會紀錄特定 section 的永久連結
+- urn 制定中：http://opendatatw.wikidot.com/gazette (by @jftsai)
+  - please help defining: 臨時提案、委員會紀錄、議事錄
+
 成員
 - cloak
 - kcwu
@@ -17,6 +21,9 @@
 VCS: 
 - [Parser Source](https://github.com/g0v/twlyparser)
 - [Rawdata](https://github.com/g0v/ly-gazette)
+
+note:
+筆記一下:立法院議事系統  ( from 立法院智庫 )
 
 ### Regular Expression Rules 定義
 
@@ -56,3 +63,122 @@ header:
       - full
       - chairman
 ```
+
+## 委員基本資料
+
+VCS: [Parser and Json](https://github.com/ronnywang/TWLegisllativeYuanData)
+
+### Avatar API
+
+提供 script include api 把 <span class="mly">名字</span>代換成有頭像、政黨 (可由 class 設定), 並且加上 infobox Kirsten Li(報名幫忙放這裡ok嗎?)
+
+Usage:
+
+```
+'http://avatars.io/50a65bb26e293122b0000073/' + hash + "?size=#type"
+where hash = crypto.createHash('md5').update("MLY/#name").digest('hex')
+```
+
+available type:
+- small
+- medium
+- large
+
+Example: 
+
+```
+md5("MLY/吳育昇") = be4f880741f86268f97812c3faec9571
+
+img is:
+http://avatars.io/50a65bb26e293122b0000073/be4f880741f86268f97812c3faec9571?size=small
+```
+
+## 公報閱讀器
+
+用網頁閱讀公報
+
+成員: 
+- clako
+- hlb
+
+聯絡方式:
+- IRC #g0v.tw on freenode.net
+
+網站: http://ly.g0v.tw.jit.su/ 
+VCS: [網站源碼](http://github.com/g0v/ly.g0v.tw)
+
+## 委員投票紀錄
+
+- 這邊有點複雜... 因為投票可分記名/不記名, 所以只能針對記名部份先做。
+- 議事錄內的投票紀錄是附件, 要怎樣去跟原議題做連結，可能要思考一下。
+- 議事錄記名投票解析 https://github.com/nansenat16/tw-legis-log-parser
+example: p.84 http://lci.ly.gov.tw/LyLCEW/agendarec1/02/pdf/08/02/09/LCEWC03_080209.pdf
+註：此範例僅是「增列討論事項是否列入院會」的投票，並非針對某議案
+- 投票可分：公告事項有異議投票、黨團提案列入議程投票、討論事項內容、法案逐條表決... 請熟悉議事規則的朋友補充
+- 是指這個嗎 - 立法程序 http://www.ly.gov.tw/02_introduce/0201_intro/introView.action?id=9&itemno=02010900
+
+## 審議條文對照表修法 diff viewer
+
+本國範例: 難以閱讀
+- 現行法條文 vs 行政院提案條文
+- 現行法條文 vs each 委員、黨團提案條文 ( click to view)
+  - 連動「行政院提案說明」與「委員、黨團提案說明」
+- basically: parse the table into 現行、各版本(條文+說明), then UI for viewing
+- 他國範例：突尼西亞 OpenGovTN
+  - this seems just a normal diff tool, we probably want something
+    web-based with both line/char highlight support and some basic UI
+    for choose which version to diff
+	
+## 各提案的追蹤 
+
+成員
+- nameofevil 
+
+notes:
+- 希望能將提案從提案到目前狀況(待省議、通過、否決)做整理。並能加上搜尋功能，讓一般大眾能夠比較注意到，尤其是跟自身相關的議題。
+- dashboard - 如 KanBan 般的法案一覽表，每個法案目前現況，距離上次更新時間
+- 目前官方的系統: 立法院法律提案審議進度系統
+	- 可配合 "立法程序" 一起看
+      http://www.ly.gov.tw/02_introduce/0201_intro/introView.action?id=9&itemno=02010900
+	  
+## 立法院公報的推荐系統 
+
+收集公民的瀏覽紀錄，甚至是評分(針對公報，以及與會立委)
+依據收集的資料來建立推荐系統(user: 公民 item: 立委或是會議的tag)，將公報推荐給可能感興趣的公民可以統計收集的資料來建立類似民調的分析結果
+
+member:
+- wush
+
+notes:
+- @pofeng 先有跨年份的全文搜索，然後加 annotation 可以達到類似的功能，類似(已經關閉的) Google Sidewiki
+- 既有的open source 推荐系統：
+  - Java 
+	- LensKit(http://lenskit.grouplens.org/) 
+	- easyrec(http://easyrec.org)
+  - Python
+	- Crab(https://github.com/muricoca/crab)
+  - PHP
+	- Vogoo(http://sourceforge.net/projects/vogoo) 這我已經有成功架起來，可和PostgreSQL整合，用起來不困難。同時提供User based、Item based的推荐功能。但是最後一次更新是3年前。需自行擴充或除錯。
+  - R
+	recommenderlab(http://r-forge.r-project.org/projects/recommenderlab/) 這是一個供測試和開發演算法用的framework
+
+## pressure your 立法委員
+
+- provide site / API to request statement for issues from your MLY
+probably starting from a congress api? http://services.sunlightlabs.com/docs/Sunlight_Congress_API/
+- 問：能跟公民監督國會聯盟的歷屆立委評比資料串起來嗎？
+
+## 議事影音整理
+
+- Needs Tech: ivod 上有議員問政影音，但是在Windows上才能看(需要MediaPlayer plugin)。想要把影片都抓下來放到youtube上，有人嘗試過嗎? @jftsai
+- @pofeng: 好像可用 NetTransport 下載 http://www.xi-soft.com/default.htm
+- pofeng: 多謝，之前在opendata.tw google group也有人建議用這個軟體，不過使用上會遇到重複抓取的問題，不知可有建議？
+- Kirsten Liu:我嘗試過最笨的手動用ie開, 載(這部分我還沒有試這個能不能拉下來,有的可以), 手動上傳, 如果載的部分能解決的話要自動化應該能做到
+NeedsWriter: @ipa ,  @pofeng , @rcchiu
+goo.gl/cBBLL
+- NeedsDesigner: @hlb
+- NeedsTalkingToRealPerson: 如何要求立法院釋出公報初稿？
+- "公報初稿(目前僅開放立法院內檢索利用)" http://www1.stat.gov.tw/fp.asp?xItem=8575&ctNode=1640
+"委員口頭質詢或發言之速記錄，經刊印公報初稿後分送發言人，發言人如有文字修正，應於三日內通知更正，屆期未通知者即照初稿編印立法院公報，按期發行" http://laws.mywoo.com/1/4/320.html
+- 11/23 在「政府資料開放加值應用研究諮詢座談會」遇到陳學聖立委助理（看報名名單似乎是唯一有來參加的立委辦公室）蔡先生。他說後來未開放的原因實際是「擔心反對黨立委拿未訂正的初稿來開記者會，但其實(院內)大家都是拿得到的」clkao: 「如果即時公布，不是更有助於澄清錯誤，並且提供上下文避免斷章取義？」他說會和公報處聯絡看如何進行
+- 老牌的 http://www.opencongress.org 有釋出源碼（https://github.com/opencongress/opencongress），包括法案追蹤、投票記錄、個資...等，看能否吃上述的資料產出台灣版？
