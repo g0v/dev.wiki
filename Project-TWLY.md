@@ -1,18 +1,22 @@
-##  公報 parser 
+## 立法院公報 parser 
 
 包含院會紀錄、委員會紀錄、質詢事項等等.
 
-原始格式是 .doc 檔, 目前由@cloak把 .doc 處理成純文字檔的raw data.
-之後再做Structure Parse 轉成 markdown, 最後再針對 markdown做 Semantic
+原始格式是 .doc 檔, 目前由 @clkao 把 .doc 用 unoconv 轉成 html, 再處理成純文字檔的 raw data.
+之後再對 txt 做 Structure Parse 轉成 markdown, 其中已經能得知的資訊則以 json 註解起來, 最後再針對 markdown做 Semantic
 分析產生成 json。
+
+[公報列表](https://github.com/g0v/ly-gazette/blob/master/raw/index.md)
 
 成員
 - clkao
 - kcwu
 - hychen
+- (please add yourself)
 
 聯絡方式:
 - IRC #g0v.tw on freenode.net
+- irc meeting 固定時間：每週一 20:00pm-20:30pm (暫定)
 
 VCS: 
 - [Parser Source](https://github.com/g0v/twlyparser)
