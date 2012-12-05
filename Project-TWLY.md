@@ -155,10 +155,9 @@ example: p.84 http://lci.ly.gov.tw/LyLCEW/agendarec1/02/pdf/08/02/09/LCEWC03_080
 notes:
 - 希望能將提案從提案到目前狀況(待省議、通過、否決)做整理。並能加上搜尋功能，讓一般大眾能夠比較注意到，尤其是跟自身相關的議題。
 - dashboard - 如 KanBan 般的法案一覽表，每個法案目前現況，距離上次更新時間
-- 目前官方的系統: 立法院法律提案審議進度系統
-	- 可配合 "立法程序" 一起看
-      http://www.ly.gov.tw/02_introduce/0201_intro/introView.action?id=9&itemno=02010900
-	  
+- 目前官方的系統: 立法院法律提案審議進度系統( http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/mempropg08in )
+- 可配合 "立法程序" 一起看 ( http://www.ly.gov.tw/02_introduce/0201_intro/introView.action?id=9&itemno=02010900 )
+ 
 ## 立法院公報的推荐系統 
 
 收集公民的瀏覽紀錄，甚至是評分(針對公報，以及與會立委)
