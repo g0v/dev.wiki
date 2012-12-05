@@ -53,6 +53,13 @@ to use named capture variable in regex string.
 #    規則名稱
 #       Regex 字串
 ---
+_alias:
+  first_last_name: # alias name
+    regex: |
+      (\s{1,2})委員(\s{1,3})
+    formater:
+      - last_name
+      - first_name
 common:
   conversationline: # 主席: 發言內容
     regex: |
@@ -61,7 +68,12 @@ header:
   title: # 公報標題
     regex: | 
       立法院第(?<ad>\S+)屆第(?<session>\S+)會期第(?<sitting>\S+?)次(?<extra>?:臨時會第(\S+)次)?會議紀錄
-
+questioning:
+  reply_from_government:
+    regex: |
+      函送%first_last_name%就(.*)所提質詢之書面答復，請查照案 # 使用alias
+    formater:
+      - title
 ```
 
 ## 委員基本資料
