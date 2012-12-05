@@ -16,7 +16,7 @@
 - clkao
 - kcwu
 - hychen
-- (please add yourself)
+- pofeng ( 遠端打雜, 可以幫忙打電話, 跑腿 )
 
 聯絡方式:
 - IRC #g0v.tw on freenode.net
@@ -26,8 +26,12 @@ VCS:
 - [Parser Source](https://github.com/g0v/twlyparser)
 - [Rawdata](https://github.com/g0v/ly-gazette)
 
-note:
-筆記一下:立法院議事系統  ( from 立法院智庫 )
+官方正式網站:
+- 立法院智庫
+- http://npl.ly.gov.tw/do/www/dbMaintainNew?dbKind=%E7%AB%8B%E6%B3%95%E9%99%A2%E6%99%BA%E5%BA%AB
+- 立法院議事系統 
+- http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/meetin
+        
 
 ### Regular Expression Rules 定義
 
