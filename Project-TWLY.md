@@ -16,7 +16,7 @@
 - clkao
 - kcwu
 - hychen
-- pofeng ( 遠端打雜, 可以幫忙打電話, 跑腿 )
+- (please add yourself)
 
 聯絡方式:
 - IRC #g0v.tw on freenode.net
@@ -31,6 +31,8 @@ VCS:
 - http://npl.ly.gov.tw/do/www/dbMaintainNew?dbKind=%E7%AB%8B%E6%B3%95%E9%99%A2%E6%99%BA%E5%BA%AB
 - 立法院議事系統 
 - http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/meetin
+- 立法院質詢系統 ( pofeng 註: 找過 "禮貌" keyword 沒辦法找到 clako 找出的資料 )
+- http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/qrin
         
 
 ### Regular Expression Rules 定義
