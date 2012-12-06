@@ -27,13 +27,9 @@ VCS:
 - [Rawdata](https://github.com/g0v/ly-gazette)
 
 官方正式網站:
-- 立法院智庫
-- http://npl.ly.gov.tw/do/www/dbMaintainNew?dbKind=%E7%AB%8B%E6%B3%95%E9%99%A2%E6%99%BA%E5%BA%AB
-- 立法院議事系統 
-- http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/meetin
-- 立法院質詢系統 ( pofeng 註: 找過 "禮貌" keyword 沒辦法找到 clkao 找出的資料 )
-- http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/qrin
-        
+- [立法院智庫](http://npl.ly.gov.tw/do/www/dbMaintainNew?dbKind=%E7%AB%8B%E6%B3%95%E9%99%A2%E6%99%BA%E5%BA%AB)
+- [立法院議事系統](http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/meetin)
+- [立法院質詢系統](http://lis.ly.gov.tw/lgcgi/ttswebpw?in_out/qrin) ( pofeng 註: 找過 "禮貌" keyword 沒辦法找到 clkao 找出的資料 )
 
 ### Regular Expression Rules 定義
 
