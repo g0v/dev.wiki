@@ -4,6 +4,11 @@
 g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是增加政府透明度的小小初步成果。在2012/12/01 第一場 hackathon，
 有更多事情在加速進行！
 
+相關文章
+- [clkao - 動員戡亂活動速記](http://blog.clkao.org/post/37185588320)
+- [gugod - g0vtw 零時黑手工作中](http://gugod.org/2012/12/g0vtw-hacking/)
+- [tkirby - g0v.tw hackath0n / 零時政府第零次動員戡亂黑客松](http://www.tkirby.org/blog/?p=1902)
+
 ## 如何加入
 
 歡迎開發者、設計者、社會運動工作者、法律專家、文字工作者， 以及有興趣的公民，來盡一己之力運用科技參與社會。
