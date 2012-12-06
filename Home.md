@@ -17,6 +17,7 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
 
 ## 聯絡方式
 - IRC: #g0v.tw on freenode.tw
+- WebChat: [g0v 聊天室](http://webchat.freenode.net/?channels=g0v.tw)
 
 ## 正在進行中的專案
 - [[立法院相關|Project-TWLY]]
