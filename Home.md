@@ -31,3 +31,4 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
 
 盡一己之力運用科技參與社會，讓我們朝[寫code當總統] (http://kalug.linux.org.tw/~lloyd/bblog/archives/2008/05/30/%E5%A6%82%E4%BD%95%E5%AF%AB_code_%E7%95%B6%E7%B8%BD%E7%B5%B1/)邁進 （大誤)
 - [台灣零時政府第零次動員戡亂黑客松](https://hackpad.com/ul6fMthof2S#g0v-hackath0n-|--台灣零時政府第零次動員戡亂黑客松)
+- [台灣零時政府立法院第零會期第零次臨時會](http://registrano.com/events/ly-g0v-0/) - 立院相關專案小組會議
