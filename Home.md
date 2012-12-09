@@ -25,7 +25,7 @@ http://www.youtube.com/watch?v=vywVfj_3R7M
 - WebChat: [g0v 聊天室](http://webchat.freenode.net/?channels=g0v.tw)
 
 ## 正在進行中的專案
-- [立法院相關](Project-TWLY)
+- [[立法院相關|Project-TWLY]]
   - 解放立法院資訊，將之轉成更開放的格式，除了可線上閱讀公報外，也可以做些有趣的分析，像是
   - 針對立法委員相關的議案，質詢內容。
   - 法案逐條比對
