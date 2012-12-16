@@ -186,6 +186,7 @@ probably starting from a congress api? http://services.sunlightlabs.com/docs/Sun
 - Needs Tech: ivod 上有議員問政影音，但是在Windows上才能看(需要MediaPlayer plugin)。想要把影片都抓下來放到youtube上，有人嘗試過嗎? @jftsai
 - @pofeng: 好像可用 NetTransport 下載 http://www.xi-soft.com/default.htm
 - pofeng: 多謝，之前在opendata.tw google group也有人建議用這個軟體，不過使用上會遇到重複抓取的問題，不知可有建議？
+- Mac 的朋友，可以試試看 Flip4Mac 這個 plugin。(感謝 Jyun-Fan Tsai 提供此資訊)
 - Kirsten Liu:我嘗試過最笨的手動用ie開, 載(這部分我還沒有試這個能不能拉下來,有的可以), 手動上傳, 如果載的部分能解決的話要自動化應該能做到
 NeedsWriter: @ipa ,  @pofeng , @rcchiu
 goo.gl/cBBLL
