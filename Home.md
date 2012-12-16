@@ -4,10 +4,9 @@
 g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是增加政府透明度的小小初步成果。在2012/12/01 第一場 hackathon，
 有更多事情在加速進行！
 
-相關文章
-- [clkao - 動員戡亂活動速記](http://blog.clkao.org/post/37185588320)
-- [gugod - g0vtw 零時黑手工作中](http://gugod.org/2012/12/g0vtw-hacking/)
-- [tkirby - g0v.tw hackath0n / 零時政府第零次動員戡亂黑客松](http://www.tkirby.org/blog/?p=1902)
+## 最新消息
+
+[台灣零時政府公報-第0期-2012-12-16]
 
 ## 如何加入
 
@@ -15,10 +14,6 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
 你可以選擇已經進行的專案加入，也可以廣邀好手進行自己的點子。
 
 有時間出時間，沒時間可以考慮出錢贊助幫忙付Hackthon的場地費，點心費。:)
-
-## 線上轉播與 YouTube 錄影：
-
-http://www.youtube.com/watch?v=vywVfj_3R7M
 
 ## 聯絡方式
 - IRC: #g0v.tw on freenode.tw
@@ -30,6 +25,8 @@ http://www.youtube.com/watch?v=vywVfj_3R7M
   - 針對立法委員相關的議案，質詢內容。
   - 法案逐條比對
   - 書面質詢事項統計等等
+- [[失蹤額同協尋|Project ChildNotFound.tw]]
+- (其他專案資訊暫存於 https://hackpad.com/ul6fMthof2S)
 
 ## 過去的活動
 
