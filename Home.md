@@ -25,7 +25,7 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
   - 針對立法委員相關的議案，質詢內容。
   - 法案逐條比對
   - 書面質詢事項統計等等
-- [[失蹤額同協尋|Project ChildNotFound.tw]]
+- [[失蹤兒童協尋|Project ChildNotFound.tw]]
 - (其他專案資訊暫存於 https://hackpad.com/ul6fMthof2S)
 
 ## 過去的活動
