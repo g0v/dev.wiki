@@ -132,6 +132,7 @@ example: p.84 http://lci.ly.gov.tw/LyLCEW/agendarec1/02/pdf/08/02/09/LCEWC03_080
 註：此範例僅是「增列討論事項是否列入院會」的投票，並非針對某議案
 - 投票可分：公告事項有異議投票、黨團提案列入議程投票、討論事項內容、法案逐條表決... 請熟悉議事規則的朋友補充
 - 是指這個嗎 - 立法程序 http://www.ly.gov.tw/02_introduce/0201_intro/introView.action?id=9&itemno=02010900
+- demo：http://g0v.github.com/ly-vote/
 
 ## 審議條文對照表修法 diff viewer
 
