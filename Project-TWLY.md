@@ -119,6 +119,7 @@ http://avatars.io/50a65bb26e293122b0000073/be4f880741f86268f97812c3faec9571?size
 - IRC #g0v.tw on freenode.net
 
 網站: http://ly.g0v.tw.jit.su/#/sitting 
+設計雛型：http://twlyreader-prototype.herokuapp.com/reader.html?json_url=/json/3948_interp.json
 VCS: [網站源碼](http://github.com/g0v/ly.g0v.tw)
 
 ## 委員投票紀錄
