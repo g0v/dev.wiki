@@ -121,7 +121,7 @@ http://avatars.io/50a65bb26e293122b0000073/be4f880741f86268f97812c3faec9571?size
 - 網站: http://ly.g0v.tw.jit.su/#/sitting 
 - 設計雛型：http://twlyreader-prototype.herokuapp.com/reader.html?json_url=/json/3948_interp.json
 - VCS: [網站源碼](http://github.com/g0v/ly.g0v.tw)
-- 可搜尋：http://open.ly.g0v.tw/
+- 搜尋功能：http://open.ly.g0v.tw/
 
 ## 委員投票紀錄
 
@@ -144,6 +144,7 @@ example: p.84 http://lci.ly.gov.tw/LyLCEW/agendarec1/02/pdf/08/02/09/LCEWC03_080
   - this seems just a normal diff tool, we probably want something
     web-based with both line/char highlight support and some basic UI
     for choose which version to diff
+
 目前demo：http://ly.g0v.tw.jit.su/#/bill/1011130070300200
 	
 ## 各提案的追蹤 
