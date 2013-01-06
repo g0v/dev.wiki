@@ -144,6 +144,7 @@ example: p.84 http://lci.ly.gov.tw/LyLCEW/agendarec1/02/pdf/08/02/09/LCEWC03_080
   - this seems just a normal diff tool, we probably want something
     web-based with both line/char highlight support and some basic UI
     for choose which version to diff
+目前demo：http://ly.g0v.tw.jit.su/#/bill/1011130070300200
 	
 ## 各提案的追蹤 
 
