@@ -118,7 +118,7 @@ http://avatars.io/50a65bb26e293122b0000073/be4f880741f86268f97812c3faec9571?size
 聯絡方式:
 - IRC #g0v.tw on freenode.net
 
-網站: http://ly.g0v.tw.jit.su/ 
+網站: http://ly.g0v.tw.jit.su/#/sitting 
 VCS: [網站源碼](http://github.com/g0v/ly.g0v.tw)
 
 ## 委員投票紀錄
