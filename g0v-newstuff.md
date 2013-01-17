@@ -17,7 +17,7 @@
 
 # 怎麼跟其他人溝通
 
-主要是使用IRC來溝通。請加入 freenode上的 #g0v。
+主要是使用IRC來溝通。請加入 freenode上的 #g0v.tw。
 不熟悉使用IRC請見[IRC設定](https://hackpad.com/g0v-hackath1n-%7C--%E6%8A%80%E8%A1%93%E5%95%8F%E9%A1%8C%E7%9C%8B%E9%80%99%E9%82%8A-PGAV6P6hb3N)或者是利用[Web界面](http://webchat.freenode.net/?channels=g0v.tw)。
 
 各專案可能會有自己偏好的溝通方式，請洽詢該專案協調者。
