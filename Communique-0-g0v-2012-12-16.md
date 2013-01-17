@@ -75,9 +75,6 @@
 
 -   後勤
     [http://www.facebook.com/groups/387816094628136](http://www.facebook.com/groups/387816094628136)
-    
-    
-    
 
 ## 經典語錄
 
@@ -92,3 +89,5 @@
         [http://106.186.18.95/tenderers/934](http://106.186.18.95/tenderers/934)
     -   11:49 < thschee> 專業陪榜公司
         
+
+![g0v Logo](http://i.imgur.com/Sndma.jpg)
