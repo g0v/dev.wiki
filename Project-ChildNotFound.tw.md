@@ -37,10 +37,16 @@ Members
 * Ash Wu (Team Leader)
 http://twitter.com/hSATAC
 http://facebook.com/hSATAC
-* Tim Chen
-* ddio
-* ETBlue
+* Tim Chen (back end programmer)
+* Chrisliuqq (back end programmer)
+* ddio (front end programmer)
+* Linmic (front end programmer) 
+* Lingxibai (visual designer)
+https://www.facebook.com/lingxibai
+* ETBlue (project manager)
 http://twitter.com/ETBlue
+* Ivy Hsu (兒福聯盟許組長)
+* Yuting Lin (兒福聯盟社工)
 
 Inspired by
 * http://notfound.org/
