@@ -43,10 +43,11 @@ http://facebook.com/hSATAC
 * Linmic (front end programmer) 
 * Lingxibai (visual designer)
 https://www.facebook.com/lingxibai
-* ETBlue (project manager)
-http://twitter.com/ETBlue
+* Mindos Cheng (coordinator)
 * Ivy Hsu (兒福聯盟許組長)
 * Yuting Lin (兒福聯盟社工)
+* ETBlue (project manager)
+http://twitter.com/ETBlue
 
 Inspired by
 * http://notfound.org/
