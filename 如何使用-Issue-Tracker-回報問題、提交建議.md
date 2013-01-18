@@ -6,7 +6,7 @@ issue tracker 是針對專案相關的議題討論，也可以用來標記特定
 
 ## 為什麼要用 Issue Tracker ?
 
-因為人的腦袋是有限度的，網站開發者也是一樣，事情一多多少就會亂掉。issue tracker 系統其實就像是一個討論區，裏面都是給開發者下一步的動作，可以幫助開發者記住他們接下來要做的事情。只要到 issue tracker 上面回報您希望開發者做的事情－－諸如修正網站問題，或是希望網站有新功能，都可以來這邊留下新的 Issue ，開發者們就會自動自發的去認領屬於他們的問題。只是在留下 issue 之前，要先確認一下是不是有人曾經留過類似的問題；重複的提問，總是會造成反感。關於為什麼要用 issue tracker，可以參考[這篇文章](http://blog.xdite.net/posts/2012/03/26/issue-tracking-project-management-agile/)。
+因為人的腦袋是有限度的，網站開發者也是一樣，事情一多就會亂掉。issue tracker 系統其實就像是一個討論區，裏面都是給開發者下一步的動作，可以幫助開發者記住他們接下來要做的事情。只要到 issue tracker 上面回報您希望開發者做的事情－－諸如修正網站問題，或是希望網站有新功能，都可以來這邊留下新的 Issue ，開發者們就會自動自發的去認領屬於他們的問題。只是在留下 issue 之前，要先確認一下是不是有人曾經留過類似的問題；重複的提問，總是會造成反感。關於為什麼要用 issue tracker，可以參考[這篇文章](http://blog.xdite.net/posts/2012/03/26/issue-tracking-project-management-agile/)。
 
 ## 如何使用
 
