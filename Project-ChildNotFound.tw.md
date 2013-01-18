@@ -42,6 +42,7 @@ http://facebook.com/hSATAC
 * ddio (front end programmer)
 * Linmic (front end programmer) 
 * Lingxibai (visual designer)
+lingxibai@gmail.com
 https://www.facebook.com/lingxibai
 * Mindos Cheng (coordinator)
 * Ivy Hsu (兒福聯盟許組長)
