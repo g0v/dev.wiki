@@ -4,6 +4,13 @@
 g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是增加政府透明度的小小初步成果。在2012/12/01 第一場 hackathon，
 有更多事情在加速進行！
 
+## 最新活動
+
+2013-01-27 [台灣零時政府第壹次公地放領黑客松](https://hackpad.com/lIoCjaeMWzC)
+* [台北場](http://registrano.com/events/g0v-hackath1n) (額滿)
+* [台中場](http://registrano.com/events/g0v-hackath1n-taichung) (額滿)
+* [高雄場](http://registrano.com/events/g0v-hackath1n-kaohsiung)
+
 ## 最新消息
 
 [[台灣零時政府公報-第0期-2012-12-16|Communique-0-g0v-2012-12-16]]
