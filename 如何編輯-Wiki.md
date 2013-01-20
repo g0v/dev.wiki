@@ -1,47 +1,47 @@
 ## Wiki是什麼
 
-依照wiki社群的定義，wiki是一種可以多人共同編輯的網頁。每一個人都可以在上面任意的修改頁面資料。當然，頁面有可能會被惡意使用者刪除；但是由於每個頁面都具有版本管理的，可以回溯到上一個版本，從而避免頁面遭到惡意修改。
+依照 wiki 社群的定義，wiki 是一種可以多人共同編輯的網頁。每一個人都可以在上面任意的修改頁面資料。當然，頁面有可能會被惡意使用者刪除；但是由於每個頁面都具有版本管理的，可以回溯到上一個版本，從而避免頁面遭到惡意修改。
 
-## 為什麼要用Wiki
-一般的網頁修改，一方面需要上傳和修改網頁的權限，沒有辦法開放給大眾使用。另外一方面，網頁修改可能涉及到許多技術問題，如HTML語法，CSS語法等等，一般人反而難以使用。wiki使用較為簡單的文字格式編輯，減少學習的時間及門檻，讓編輯者可以更專注在編輯本身。通常，我們會使用Wiki進行知識的收集和管理，讓一般人可以藉由wiki上的文件更快速的進入狀況。
+## 為什麼要用 Wiki
+一般的網頁修改，一方面需要上傳和修改網頁的權限，沒有辦法開放給大眾使用。另外一方面，網頁修改可能涉及到許多技術問題，如 HTML 語法，CSS 語法等等，一般人反而難以使用。wiki 使用較為簡單的文字格式編輯，減少學習的時間及門檻，讓編輯者可以更專注在編輯本身。通常，我們會使用 wiki 進行知識的收集和管理，讓一般人可以藉由 wiki 上的文件更快速的進入狀況。
 
 ## 尋找 Wiki 頁面
-要尋找頁面裡是否有相應的Wiki頁面，可以在首頁中點選Wiki：
+要尋找頁面裡是否有相應的 wiki 頁面，可以在首頁中點選「Wiki」：
 
 [[http://i.imgur.com/C03Okmg.jpg]]
 
-接著只會進入到Wiki的首頁。要看到更多頁面，請點選旁邊的Pages：
+接著只會進入到Wiki的首頁。要看到更多頁面，請點選旁邊的「Pages」：
 
 [[http://i.imgur.com/p5mCAle.jpg]]
 
 ## 新增、修改 Wiki 頁面
 
-如果找不到相應的頁面，可以點選 New Pages 編輯新的頁面：
+如果找不到相應的頁面，可以點選「New Pages」編輯新的頁面：
 
 [[http://i.imgur.com/uBTVgiN.jpg]]
 
-這邊可以輸入新的標題，點選OK送出。
+這邊可以輸入新的標題，點選「OK」送出。
 
 [[http://i.imgur.com/goMRlPS.jpg]]
 
-如果想要修改相應的頁面，在相應的頁面上點選Edit：
+如果想要修改相應的頁面，在相應的頁面上點選「Edit Page」：
 
 [[http://i.imgur.com/Ai12piD.jpg]]
 
-修改完畢以後，可以點選Preview先預覽頁面，也可以點選Save存檔退出。
+修改完畢以後，可以點選「Preview」先預覽頁面，也可以點選「Save」存檔退出。
 
 [[http://i.imgur.com/uSiaRNL.jpg]]
 
-編輯好的頁面就會出現在Pages列表上了。
+編輯好的頁面就會出現在 Pages 列表上了。
 
 [[http://i.imgur.com/1qAad2n.jpg]]
 
-可以點選Page History觀看修改的歷史紀錄：
+可以點選「Page History」觀看修改的歷史紀錄：
 
 [[http://i.imgur.com/Pb0t4g4.jpg]]
 
 ## 語法
-github的wiki支援多種語法，其中預設使用的是Markdown。在這邊針對語法按鈕進行說明。
+github 的 wiki 支援多種語法，其中預設使用的是 Markdown。在這邊針對語法按鈕進行說明。
 
 [[http://i.imgur.com/kFqAlLh.jpg]]
 
@@ -92,7 +92,7 @@ github的wiki支援多種語法，其中預設使用的是Markdown。在這邊�
 `![g0v Logo圖片](http://i.imgur.com/3iwGfBW.png)`
 
 說明：  
-[[http://i.imgur.com/CKiMcIc.jpg]]
+[[http://i.imgur.com/4I32IkN.jpg]]
 
 效果：  
 ![g0v Logo圖片](http://i.imgur.com/3iwGfBW.png)
