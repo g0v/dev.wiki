@@ -8,20 +8,42 @@
 ## 尋找 Wiki 頁面
 要尋找頁面裡是否有相應的Wiki頁面，可以在首頁中點選Wiki：
 
+[[http://i.imgur.com/C03Okmg.jpg]]
+
 接著只會進入到Wiki的首頁。要看到更多頁面，請點選旁邊的Pages：
+
+[[http://i.imgur.com/p5mCAle.jpg]]
 
 ## 新增、修改 Wiki 頁面
 
-如果找不到相應的頁面，可以點選 New Wiki 編輯新的頁面：
+如果找不到相應的頁面，可以點選 New Pages 編輯新的頁面：
+
+[[http://i.imgur.com/uBTVgiN.jpg]]
+
+這邊可以輸入新的標題，點選OK送出。
+
+[[http://i.imgur.com/goMRlPS.jpg]]
 
 如果想要修改相應的頁面，在相應的頁面上點選Edit：
 
+[[http://i.imgur.com/Ai12piD.jpg]]
+
 修改完畢以後，可以點選Preview先預覽頁面，也可以點選Save存檔退出。
+
+[[http://i.imgur.com/uSiaRNL.jpg]]
 
 編輯好的頁面就會出現在Pages列表上了。
 
+[[http://i.imgur.com/1qAad2n.jpg]]
+
+可以點選Page History觀看修改的歷史紀錄：
+
+[[http://i.imgur.com/Pb0t4g4.jpg]]
+
 ## 語法
 github的wiki支援多種語法，其中預設使用的是Markdown。在這邊針對語法按鈕進行說明。
+
+[[http://i.imgur.com/kFqAlLh.jpg]]
 
 ###語法及範例：
 
@@ -57,6 +79,9 @@ github的wiki支援多種語法，其中預設使用的是Markdown。在這邊�
 語法：  
 `[Google 首頁](http://www.google.com)`
 
+說明：  
+[[http://i.imgur.com/BvTzqb6.jpg]]
+
 效果：  
 [Google 首頁](http://www.google.com)
 
@@ -65,6 +90,9 @@ github的wiki支援多種語法，其中預設使用的是Markdown。在這邊�
 
 語法：  
 `![g0v Logo圖片](http://i.imgur.com/3iwGfBW.png)`
+
+說明：  
+[[http://i.imgur.com/CKiMcIc.jpg]]
 
 效果：  
 ![g0v Logo圖片](http://i.imgur.com/3iwGfBW.png)
@@ -146,6 +174,8 @@ _斜體_
 ####更多語法
 
 如果想要自己手動輸入更多不同的語法，可以點擊問號按鈕參考：
+
+[[http://i.imgur.com/CKiMcIc.jpg]]
 
 除了點擊問號按鈕以外，也可以參考[這篇文章](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)。
 
