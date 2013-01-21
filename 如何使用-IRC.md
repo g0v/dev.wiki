@@ -62,3 +62,8 @@ http://webchat.freenode.net/?channels=g0v.tw
 ### 在 IRC 上打的文字出現亂碼怎麼辦
 
 用 Web 版應該不會遇到這個問題。
+
+### 別人在 IRC 上面聊了什麼？
+
+我們製作了一個簡單的 log 機器人，會把 IRC 上的訊息撈下來。如果想知道今天大家聊了什麼，可以點這邊：  
+http://logbot.owo.tw:5000/channel/g0v.tw/today
