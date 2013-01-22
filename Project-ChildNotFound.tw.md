@@ -50,7 +50,7 @@ http://facebook.com/hSATAC
 * Linmic (front end programmer) 
 * timdream (front end programmer) https://twitter.com/timdream
 * Lingxibai (visual designer)
-lingxibai@gmail.com
+lingxibai at gmail.com
 https://www.facebook.com/lingxibai
 * Mindos Cheng (coordinator)
 * Ivy Hsu (兒福聯盟許組長)
