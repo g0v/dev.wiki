@@ -46,6 +46,7 @@ http://facebook.com/hSATAC
 * Chrisliuqq (back end programmer)
 * ddio (front end programmer)
 * Linmic (front end programmer) 
+* timdream (front end programmer) https://twitter.com/timdream
 * Lingxibai (visual designer)
 lingxibai@gmail.com
 https://www.facebook.com/lingxibai
