@@ -21,9 +21,9 @@ Wireframe of childnotfound.tw/index.html / ET
 ![Wireframe](https://trello-attachments.s3.amazonaws.com/50b967f4ac1f2a021800b3d5/50be3f5b7361f911710088ac/b27f4e9d4e1aa4bc1f1ccae239f7f394/childnotfound.tw.png)
 
 Visual Design / Lingxibai
-![Logo](http://d.pr/i/ngVj)
-![Home Page](http://d.pr/i/Tpsq)
-![404 Page](http://d.pr/i/RRdt)
+![Logo](https://s3-us-west-2.amazonaws.com/droplr.storage/files/acc_110535/ngVj?AWSAccessKeyId=AKIAJSVQN3Z4K7MT5U2A&Expires=1358838771&Signature=0YGYTGqvL4rTqQyhXkYWJLlnNFQ%3D&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27logo1_on_blue.jpg)
+![Home Page](https://s3-us-west-2.amazonaws.com/droplr.storage/files/acc_110535/Tpsq?AWSAccessKeyId=AKIAJSVQN3Z4K7MT5U2A&Expires=1358838693&Signature=Pdl8sgG%2F5TjtMOsc2dYXWQ0ZF60%3D&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27HP.jpg)
+![404 Page](https://s3-us-west-2.amazonaws.com/droplr.storage/files/acc_110535/RRdt?AWSAccessKeyId=AKIAJSVQN3Z4K7MT5U2A&Expires=1358838712&Signature=LWoENj2v%2F2MAb3%2BQ8KuWE23713I%3D&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27demo%2520page.jpg)
 
 # We are working on
 
