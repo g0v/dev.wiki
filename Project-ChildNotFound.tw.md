@@ -20,6 +20,11 @@ Demo page （目前僅 404 內嵌頁面，預計加入部落格側邊欄內嵌�
 Wireframe of childnotfound.tw/index.html / ET
 ![Wireframe](https://trello-attachments.s3.amazonaws.com/50b967f4ac1f2a021800b3d5/50be3f5b7361f911710088ac/b27f4e9d4e1aa4bc1f1ccae239f7f394/childnotfound.tw.png)
 
+Visual Design / Lingxibai
+[Logo](http://d.pr/i/ngVj)
+[Home Page](http://d.pr/i/Tpsq)
+[404 Page](http://d.pr/i/RRdt)
+
 # We are working on
 
 Trello board
