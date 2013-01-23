@@ -23,7 +23,7 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
 有時間出時間，沒時間可以考慮出錢贊助幫忙付Hackthon的場地費，點心費。:)
 
 ## 聯絡方式
-- IRC: #g0v.tw on freenode.tw
+- IRC: #g0v.tw on freenode.net
 - WebChat: [g0v 聊天室](http://webchat.freenode.net/?channels=g0v.tw)
 
 ## 正在進行中的專案
