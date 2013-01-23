@@ -7,6 +7,7 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
 ## 最新活動
 
 2013-01-27 [台灣零時政府第壹次公地放領黑客松](https://hackpad.com/lIoCjaeMWzC)
+
 * [台北場](http://registrano.com/events/g0v-hackath1n) (額滿)
 * [台中場](http://registrano.com/events/g0v-hackath1n-taichung) (額滿)
 * [高雄場](http://registrano.com/events/g0v-hackath1n-kaohsiung)
@@ -23,25 +24,28 @@ g0v.tw 在yahoo hackday 做了中央預算視覺化贏得佳作，但這只是�
 有時間出時間，沒時間可以考慮出錢贊助幫忙付Hackthon的場地費，點心費。:)
 
 ## 聯絡方式
-- IRC: #g0v.tw on freenode.net
-- WebChat: [g0v 聊天室](http://webchat.freenode.net/?channels=g0v.tw)
+
+* IRC: #g0v.tw on freenode.net
+* WebChat: [g0v 聊天室](http://webchat.freenode.net/?channels=g0v.tw)
 
 ## 正在進行中的專案
-- [中央政府總預算](http://budget.g0v.tw)
-- [[立法院相關|Project-TWLY]]
-  - 解放立法院資訊，將之轉成更開放的格式，除了可線上閱讀公報外，也可以做些有趣的分析，像是
-  - 針對立法委員相關的議案，質詢內容。
-  - 法案逐條比對
-  - 書面質詢事項統計等等
-- [[失蹤兒童協尋|Project ChildNotFound.tw]]
-- [尋找Data Q&A系統](http://data.g0v.tw/)
-- [政府標案透明化](https://hackpad.com/g0v.tw-%E6%94%BF%E5%BA%9C%E6%A8%99%E6%A1%88-0M0HW9tSVNQ)
-- (其他專案資訊暫存於 https://hackpad.com/ul6fMthof2S)
+
+* [中央政府總預算](http://budget.g0v.tw)
+* [[立法院相關|Project-TWLY]]
+  * 解放立法院資訊，將之轉成更開放的格式，除了可線上閱讀公報外，也可以做些有趣的分析，像是
+  * 針對立法委員相關的議案，質詢內容。
+  * 法案逐條比對
+  * 書面質詢事項統計等等
+* [[失蹤兒童協尋|Project ChildNotFound.tw]]
+* [尋找Data Q&A系統](http://data.g0v.tw/)
+* [政府標案透明化](https://hackpad.com/g0v.tw-%E6%94%BF%E5%BA%9C%E6%A8%99%E6%A1%88-0M0HW9tSVNQ)
+* (其他專案資訊暫存於 https://hackpad.com/ul6fMthof2S)
 
 ## 過去的活動
 
 ### 黑客松
 
 盡一己之力運用科技參與社會，讓我們朝[寫code當總統] (http://kalug.linux.org.tw/~lloyd/bblog/archives/2008/05/30/%E5%A6%82%E4%BD%95%E5%AF%AB_code_%E7%95%B6%E7%B8%BD%E7%B5%B1/)邁進（大誤）
-- [台灣零時政府第零次動員戡亂黑客松](https://hackpad.com/ul6fMthof2S#g0v-hackath0n-|--台灣零時政府第零次動員戡亂黑客松)
-- [台灣零時政府立法院第零會期第零次臨時會](http://registrano.com/events/ly-g0v-0/) - 立院相關專案小組會議
+
+* [台灣零時政府第零次動員戡亂黑客松](https://hackpad.com/ul6fMthof2S#g0v-hackath0n-|--台灣零時政府第零次動員戡亂黑客松)
+* [台灣零時政府立法院第零會期第零次臨時會](http://registrano.com/events/ly-g0v-0/) - 立院相關專案小組會議
