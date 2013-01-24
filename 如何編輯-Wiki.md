@@ -9,42 +9,42 @@
 
 要尋找頁面裡是否有相應的 wiki 頁面，可以在首頁中點選「Wiki」，或直接點[這裡](https://github.com/g0v/dev/wiki)：
 
-[[http://i.imgur.com/C03Okmg.jpg]]
+![](http://i.imgur.com/C03Okmg.jpg)
 
 接著只會進入到 wiki 的首頁。要看到更多頁面，請點選旁邊的「Pages」，或直接點[這裡](https://github.com/g0v/dev/wiki/_pages)：
 
-[[http://i.imgur.com/p5mCAle.jpg]]
+![](http://i.imgur.com/p5mCAle.jpg)
 
 ## 新增、修改 Wiki 頁面
 
 如果對於 wiki 的內容不滿意，或是覺得需要新增別的條目，可以新增 wiki 頁面，或是對已有的頁面進行修改。新增、修改 wiki 需要先以 github 帳號登入。如果想要修改相應的頁面，點進相應的頁面以後，在右上方點選「Edit Page」：
 
-[[http://i.imgur.com/Ai12piD.jpg]]
+![](http://i.imgur.com/Ai12piD.jpg)
 
 如果找不到相應的頁面，可以點選「New Pages」編輯新的頁面：
 
-[[http://i.imgur.com/uBTVgiN.jpg]]
+![](http://i.imgur.com/uBTVgiN.jpg)
 
 這邊可以輸入新的標題，點選「OK」送出。
 
-[[http://i.imgur.com/goMRlPS.jpg]]
+![](http://i.imgur.com/goMRlPS.jpg)
 
 修編輯畢以後，可以點選「Preview」先預覽頁面，也可以點選「Save」存檔退出。
 
-[[http://i.imgur.com/uSiaRNL.jpg]]
+![](http://i.imgur.com/uSiaRNL.jpg)
 
 編輯好的頁面就會出現在 Pages 列表上了。
 
-[[http://i.imgur.com/1qAad2n.jpg]]
+![](http://i.imgur.com/1qAad2n.jpg)
 
 可以點選「Page History」觀看修改的歷史紀錄：
 
-[[http://i.imgur.com/Pb0t4g4.jpg]]
+![](http://i.imgur.com/Pb0t4g4.jpg)
 
 ## 語法
 github 的 wiki 支援多種語法，其中預設使用的是 [Markdown](http://markdown.tw/)。在這邊針對語法按鈕進行說明。
 
-[[http://i.imgur.com/kFqAlLh.jpg]]
+![](http://i.imgur.com/kFqAlLh.jpg)
 
 ###語法及範例：
 
@@ -85,7 +85,7 @@ github 的 wiki 支援多種語法，其中預設使用的是 [Markdown](http://
 `[Google 首頁](http://www.google.com)`
 
 說明：  
-[[http://i.imgur.com/BvTzqb6.jpg]]
+![](http://i.imgur.com/BvTzqb6.jpg)
 
 效果：  
 [Google 首頁](http://www.google.com)
@@ -98,7 +98,7 @@ github 的 wiki 支援多種語法，其中預設使用的是 [Markdown](http://
 `![g0v Logo圖片](http://i.imgur.com/3iwGfBW.png)`
 
 說明：  
-[[http://i.imgur.com/4I32IkN.jpg]]
+![](http://i.imgur.com/4I32IkN.jpg)
 
 效果：  
 ![g0v Logo圖片](http://i.imgur.com/3iwGfBW.png)
@@ -189,7 +189,7 @@ _斜體_
 
 如果想要自己手動輸入更多不同的語法，可以點擊問號按鈕參考：
 
-[[http://i.imgur.com/CKiMcIc.jpg]]
+![](http://i.imgur.com/CKiMcIc.jpg)
 
 除了點擊問號按鈕以外，也可以參考[這篇文章](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)。
 
