@@ -12,13 +12,13 @@ Issue tracker 是針對專案相關的議題討論，也可以用來標記特定
 
 首先要打開 issue tracker，先點選右上方的「Issues」按鈕。或點選[這個連結](https://github.com/g0v/dev/issues)
 
-[[http://i.imgur.com/ihtIa.jpg]]
+![](http://i.imgur.com/ihtIa.jpg)
 
 進入以後，首先看到右下方一列就是目前所有正在討論中的 issue。如果有問題，可以先看看是不是已經被列在這裡，或是列在右邊的「closed issue」。如果有列出來，通常代表已經有人注意到這個問題了，可以點選加入討論。如果沒有看到，那就要自己建立一個。
 
-[[http://i.imgur.com/PcqvQ.jpg]]
+![](http://i.imgur.com/PcqvQ.jpg)
 
-[[http://i.imgur.com/IFNcc.jpg]]
+![](http://i.imgur.com/IFNcc.jpg)
 
 建立一個issue請點選右上角「New issue」提交之前，您可能要先登入 github 帳號。
 
