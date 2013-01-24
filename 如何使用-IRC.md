@@ -1,6 +1,6 @@
 ## 什麼是 IRC
 
-IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天方式，類似M群或是聊天室這種群體聊天方式。網路上有許多的 IRC 伺服器，如 Freenode、Rizon 等。g0v.tw 選擇使用 Freenode （網址：irc.freenode.net）作為頻道所在的伺服器。我們在 Freenode 上開了一個頻道，頻道名稱是 #g0v.tw。
+IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天方式，類似M群或是聊天室這種群體聊天方式。網路上有許多的 IRC 伺服器，如 Freenode、Rizon 等。g0v.tw 選擇使用 Freenode （網址：irc.freenode.net）作為頻道所在的伺服器。我們在 Freenode 上開了一個頻道，頻道名稱是 `#g0v.tw`。
 
 
 ## 為什麼要用 IRC
@@ -10,7 +10,7 @@ IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天
 
 ## 如何進入 IRC（web 版本）
 
-Freenode 站有提供方便的 Web 介面，不用裝別的軟體就可以使用。用以下連結登入 #g0v.tw 聊天頻道：
+Freenode 站有提供方便的 Web 介面，不用裝別的軟體就可以使用。您可以用以下連結登入 #g0v.tw 聊天頻道：
 http://webchat.freenode.net/?channels=g0v.tw
 
 但這個頁面還是有一些欄位要填：  
@@ -19,11 +19,11 @@ http://webchat.freenode.net/?channels=g0v.tw
 * 接下來有塊歪七扭八的英文字是用來防程式登入的，叫做「Captcha」，請在下面的空行中照著填入。  
 都確認輸入無誤以後，點「Connect」按鈕就可以連上了。
 
-[[http://i.imgur.com/ajOZuKd.jpg]]
+![](http://i.imgur.com/ajOZuKd.jpg)
 
 如果你的帳號有認証過，那麼就請勾選「Auth to Service」，填寫相應的欄位：
 
-[[http://i.imgur.com/0WFKQPA.jpg]]
+![](http://i.imgur.com/0WFKQPA.jpg)
 
 ## 進入 #g0v.tw 頻道之後要做什麼 ( Web 版本 )
 
@@ -31,9 +31,9 @@ http://webchat.freenode.net/?channels=g0v.tw
 * 畫面的最下方，那條長框是輸入用的，在那邊打字，再按「Enter」就會送出，大家就看得到了。
 * 左上方有「Status」與「#g0v.tw」兩個分頁。如果再加入別的頻道也會顯示出來，點它可以切換頻道。
 
-[[http://i.imgur.com/BLJkERo.jpg]]
+![](http://i.imgur.com/BLJkERo.jpg)
 
-[[http://i.imgur.com/2lVwtdL.jpg]]
+![](http://i.imgur.com/2lVwtdL.jpg)
 
 ### 如何進入 #g0v.tw 頻道
 
@@ -50,7 +50,7 @@ http://webchat.freenode.net/?channels=g0v.tw
 把以下指令的 rosemary 換成你要傳的 ID，你們的交談會在左上角獨立成一個分頁。  
 `/msg rosemary`
 
-[[http://i.imgur.com/gEZunWZ.jpg]]
+![](http://i.imgur.com/gEZunWZ.jpg)
 
 ### 如何表示動作
 
