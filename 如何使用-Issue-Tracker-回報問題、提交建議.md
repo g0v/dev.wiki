@@ -22,34 +22,34 @@ Issue tracker 是針對專案相關的議題討論，也可以用來標記特定
 
 建立一個issue請點選右上角「New issue」提交之前，您可能要先登入 github 帳號。
 
-[[http://i.imgur.com/YP6DA.jpg]]
+![](http://i.imgur.com/YP6DA.jpg)
 
 在左邊可以輸入問題，上面是標題，務必取一個讓人一目了然的標題。下面是內容，如果是網站有問題，請務必告訴我們：您使用哪種瀏覽器？您的使用環境為何？怎樣的步驟可以看到這個問題？這些描述有助於幫助我們找到問題點。如果有圖片更好，可以點選底下的「choose an image」上傳圖片。
 
-[[http://i.imgur.com/QFyPj.jpg]]
+![](http://i.imgur.com/QFyPj.jpg)
 
 這些內容可以以特定語法輸入。Github 的 issue tracker 支援 [Markdown](http://markdown.tw/) 語法的文字。相關語法可以看[這篇](https://github.com/g0v/dev/wiki/%E5%A6%82%E4%BD%95%E7%B7%A8%E8%BC%AF-Wiki)，或更詳細的[這篇](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)。底下是簡易的語法範例。
 
-[[http://i.imgur.com/mZoS1.jpg]]
+![](http://i.imgur.com/mZoS1.jpg)
 
 輸入完畢以後，可以點選「Preview」預覽一下是不是輸入正確。是的話就可以送出了。
 
-[[http://i.imgur.com/lKIMm.jpg]]
+![](http://i.imgur.com/lKIMm.jpg)
 
 送出以後，可以在清單裏面看到
 
-[[http://i.imgur.com/QOCXD.jpg]]
+![](http://i.imgur.com/QOCXD.jpg)
 
 如果這個問題有後續發展，可以點選連結進去。可以點選右上角的「Edit」修改原本的問題，也可以在底下附加留言。
 
-[[http://i.imgur.com/mPj5M.jpg]]
+![](http://i.imgur.com/mPj5M.jpg)
 
 如果問題解決了，就點選「Close」這個選項，把問題給關閉吧！
 
-[[http://i.imgur.com/6zEM1.jpg]]
+![](http://i.imgur.com/6zEM1.jpg)
 
 出現這個「Closed」的標記，就代表問題已經解決了。
 
-[[http://i.imgur.com/R0gGs.jpg]]
+![](http://i.imgur.com/R0gGs.jpg)
 
 以上就是使用方法！感謝您的閱讀。
