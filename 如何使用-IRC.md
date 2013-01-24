@@ -10,7 +10,7 @@ IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天
 
 ## 如何進入 IRC（web 版本）
 
-Freenode 站有提供方便的 Web 介面，不用裝別的軟體就可以使用。您可以用以下連結登入 #g0v.tw 聊天頻道：
+Freenode 站有提供方便的 Web 介面，不用裝別的軟體就可以使用。您可以用以下連結登入 #g0v.tw 聊天頻道：  
 http://webchat.freenode.net/?channels=g0v.tw
 
 但這個頁面還是有一些欄位要填：  
@@ -57,7 +57,7 @@ http://webchat.freenode.net/?channels=g0v.tw
 雖然在 IRC 上最近做的事說話，但有時會想要傳達自己的動作。例如說，我想表示我去睡了，可以打：  
 `/me 去睡了。`  
 就會顯示成：  
-`MindosCheng 去睡了。`
+`* MindosCheng 去睡了。`
 
 ### 在 IRC 上打的文字出現亂碼怎麼辦
 
