@@ -86,6 +86,15 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
   - 相關連結：
     - http://www.slideshare.net/littlebtc/git-5528339
 
+###程式碼測試工具
+* Travis CI
+  - 網址：https://travis-ci.org/
+  - 持續整合(Continuous integration, CI)是最近流行的程式碼測試工具。這個工具可以撈出最新版的程式碼，並且根據設置自動測試程式碼內容，並且產生報表，方便開發人員快速找到問題所在。有了這個工具，就不用擔心程式碼上線了才發現有嚴重錯誤導致無法使用網站的問題出現。
+  - 相關網址：
+    - http://www.dotblogs.com.tw/hatelove/archive/2011/12/25/introducing-continuous-integration.aspx
+    - http://www.juvenxu.com/2012/03/06/travis-ci/
+    - http://dreamhead.blogbus.com/logs/227268386.html
+
 ###純文字共享：
 * gist
   - 網址：http://gist.github.com
