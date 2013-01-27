@@ -95,11 +95,17 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
 * dropbox
   - 網址：http://www.dropbox.com
   - 說明：Dropbox是好用的線上磁碟管理，同時可以把檔案同步到電腦上。如果有非文件類的檔案需要共享，dropbox是很好的工具。
+  - 相關連結：
+    - http://blog.xuite.net/yh96301/blog/36409663-Dropbox%E5%85%8D%E8%B2%BB%E7%A9%BA%E9%96%93
+    - http://edumeme.blogspot.com/2011/03/dropbox.html
   
 ###文件共享：
 * google drive
   - 網址：http://drive.google.com
   - 說明：相信很多人都有用email不斷的寄送文件的經驗，到最後，整個郵件信箱裏面都塞滿了各個版本的文件。Google drive可以建立各種office文件，可以開放讓許多人一起同時編輯同一個文件，也可以開放部份的註解權限。隨時打開文件都是最新的版本，您再也不用打開信箱或是搜尋電腦中的同名文件了。
+  - 相關連結：
+    - http://edumeme.blogspot.com/2011/05/google-docs-word.html
+    - http://ctld.ntu.edu.tw/_epaper/news_detail.php?nid=147
 
 ###圖片共享：
 * imgur
