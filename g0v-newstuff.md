@@ -58,16 +58,16 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
 # 好用的工具
 
 ###訊息交換，聊天
-* irc
+* IRC
   - http://webchat.freenode.net/?channels=g0v.tw
-  - 為了可以和這些參加活動的人同時交流問題，強烈建議一定要學習使用IRC。在IRC上，可以簡單的和大家討論意見，也可以在上面找幫手，或是參與大家的討論。
+  - 為了可以和這些參加活動的人同時交流問題，強烈建議一定要學習使用 IRC。在 IRC 上，可以簡單的和大家討論意見，也可以在上面找幫手，或是參與大家的討論。
   - 相關連結：
     - https://github.com/g0v/dev/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-IRC
 
 ###專案管理、事項追蹤：
 * trello
   - http://trello.com
-  - 說明：Trello是由著名的軟件工程師Joel Spolsky開發的一個社交型團隊協作平台。每個人都可以在上面註冊一個帳號。一個專案可以開一個board，把該完成的工作放上去，再分發給各參與者。參與者在自己的board裏面就可以看到來自各不同專案的工作，而專案主導者也可以簡單地追蹤各個工作的完成度。
+  - 說明：Trello 是由著名的軟件工程師 Joel Spolsky 開發的一個社交型團隊協作平台。每個人都可以在上面註冊一個帳號。一個專案可以開一個 board，把該完成的工作放上去，再分發給各參與者。參與者在自己的 board 裏面就可以看到來自各不同專案的工作，而專案主導者也可以簡單地追蹤各個工作的完成度。
   - 相關連結：
     - http://www.linuxpilot.com/software/kiji/2011092201Trello
     - http://www.360doc.com/content/12/0712/11/4565_223745578.shtml
@@ -75,7 +75,7 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
 ###製作網站原型
 * moqups
   - https://moqups.com/
-  - moqups是一個好用的線上web UI設計工具，可以用來快速產生網頁原型。
+  - moqups 是一個好用的線上 web UI 設計工具，可以用來快速產生網頁原型。如果您有個網站想要示範給大家看，讓其他人了解您的想法，可以嘗試使用 moqups 先把網站的原形做出來，方便後續和大家討論其中的功能。
   - 相關連結：
     - http://www.oschina.net/p/moqups
 
@@ -94,7 +94,7 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
 ###檔案共享：
 * dropbox
   - 網址：http://www.dropbox.com
-  - 說明：Dropbox是好用的線上磁碟管理，同時可以把檔案同步到電腦上。如果有非文件類的檔案需要共享，dropbox是很好的工具。
+  - 說明：Dropbox 是好用的線上磁碟管理，同時可以把檔案同步到電腦上。有時候為了傳較大的檔案，我們需要打開像 MSN 這類聊天軟體，等待對方上線，然後兩個人使用 MSN 慢慢的傳遞檔案。如果有許多人，那麼還要一個一個傳遞，非常麻煩。dropbox 可以讓您方便的用瀏覽器上傳檔案，或甚至只要把檔案放到電腦上的 dropbox 共用資料夾即可。等資料上傳完畢以後，就可以把資料開放給許多人同時下載，降低傳檔的等待及麻煩。
   - 相關連結：
     - http://blog.xuite.net/yh96301/blog/36409663-Dropbox%E5%85%8D%E8%B2%BB%E7%A9%BA%E9%96%93
     - http://edumeme.blogspot.com/2011/03/dropbox.html
@@ -102,7 +102,7 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
 ###文件共享：
 * google drive
   - 網址：http://drive.google.com
-  - 說明：相信很多人都有用email不斷的寄送文件的經驗，到最後，整個郵件信箱裏面都塞滿了各個版本的文件。Google drive可以建立各種office文件，可以開放讓許多人一起同時編輯同一個文件，也可以開放部份的註解權限。隨時打開文件都是最新的版本，您再也不用打開信箱或是搜尋電腦中的同名文件了。
+  - 說明：相信很多人都有用 email 不斷地寄送文件的經驗，到最後，整個郵件信箱裏面都塞滿了各個版本的文件。Google drive 可以建立各種 office 文件，可以開放讓許多人一起同時編輯同一個文件，也可以開放部份的註解權限。隨時打開文件都是最新的版本，您再也不用打開信箱或是搜尋電腦中的同名文件了。
   - 相關連結：
     - http://edumeme.blogspot.com/2011/05/google-docs-word.html
     - http://ctld.ntu.edu.tw/_epaper/news_detail.php?nid=147
