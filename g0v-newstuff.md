@@ -54,3 +54,56 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
 
 * 怎麼參加黑客松(tbd to final link)
 * 技術問題 FAQ (tbd to final link)
+
+# 好用的工具
+
+###訊息交換，聊天
+* irc
+  - http://webchat.freenode.net/?channels=g0v.tw
+  - 為了可以和這些參加活動的人同時交流問題，強烈建議一定要學習使用IRC。在IRC上，可以簡單的和大家討論意見，也可以在上面找幫手，或是參與大家的討論。
+  - 相關連結：
+    - https://github.com/g0v/dev/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-IRC
+
+###專案管理、事項追蹤：
+* trello
+  - http://trello.com
+  - 說明：Trello是由著名的軟件工程師Joel Spolsky開發的一個社交型團隊協作平台。每個人都可以在上面註冊一個帳號。一個專案可以開一個board，把該完成的工作放上去，再分發給各參與者。參與者在自己的board裏面就可以看到來自各不同專案的工作，而專案主導者也可以簡單地追蹤各個工作的完成度。
+  - 相關連結：
+    - http://www.linuxpilot.com/software/kiji/2011092201Trello
+    - http://www.360doc.com/content/12/0712/11/4565_223745578.shtml
+  
+###製作網站原型
+* moqups
+  - https://moqups.com/
+  - moqups是一個好用的線上web UI設計工具，可以用來快速產生網頁原型。
+  - 相關連結：
+    - http://www.oschina.net/p/moqups
+
+###程式碼管理：
+* github
+  - http://github.com
+  - 很多人都有這樣的煩惱：程式碼修過好幾次以後，早已認不得最新的是哪個版本，最舊的是哪個版本。為了解決這個問題，Linus Torvalds開發了git作為管理程式碼的工具。git是一個很好用的分散式程式碼版本管理工具。而github則是使用git的社交網站。每個人都可以有自己的程式碼，你可以在上面複製，或是協助修改別人的程式碼。
+  - 相關連結：
+    - http://www.slideshare.net/littlebtc/git-5528339
+
+###純文字共享：
+* gist
+  - http://gist.github.com
+  - gist是github推出來的服務，利用版本管理的概念來管理文字。在上面打的字也就跟著可以隨時修改，也可以隨時回復到舊的版本，不用擔心誤刪文字。
+
+###檔案共享：
+* dropbox
+  - http://www.dropbox.com
+  - Dropbox是好用的線上磁碟管理，同時可以把檔案同步到電腦上。如果有非文件類的檔案需要共享，dropbox是很好的工具。
+  
+###文件共享：
+* google drive
+  - http://drive.google.com
+  - 相信很多人都有用email不斷的寄送文件的經驗，到最後整個郵件信箱裏面都塞滿了各個版本的文件。Google drive可以建立各種office文件，可以開放讓許多人一起同時編輯同一個文件，也可以開放部份的註解權限。隨時打開文件都是最新的版本，您再也不用打開信箱或是搜尋電腦中的同名文件了。
+
+###圖片共享：
+* imgur
+  - http://imgur.com
+  - imgur是一個好用的圖片分享網站。把圖片傳上去以後，imgur會給您一個簡短的網址，方便在各個地方分享。
+* droplr
+  - http://droplr.com
