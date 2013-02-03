@@ -117,6 +117,12 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
     * http://edumeme.blogspot.com/2011/05/google-docs-word.html
     * http://ctld.ntu.edu.tw/_epaper/news_detail.php?nid=147
 
+* hackpad
+  - 網址：https://hackpad.com/
+  - 說明：大多數人在電腦上如果想要紀錄一些簡單的資訊，應該很少會選擇新增一個 word 檔案，通常比較可能會新建一個純文字檔案。hackpad 就是一個多人共同編輯的純文字檔案。而它不只是純文字檔，也支援 markdown 語法，可以簡單的製作一個看起來還不錯的文件。
+  - 相關連結：
+    * https://hackpad.com/JrHwLqM8nkO
+
 ###圖片共享：
 * imgur
   - 網址：http://imgur.com
