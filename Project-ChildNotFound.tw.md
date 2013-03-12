@@ -20,12 +20,12 @@ Demo page （目前僅 404 內嵌頁面，預計加入部落格側邊欄內嵌�
 * https://www.google.com/fusiontables/data?docid=1GQZncTnbkzgJ8tM-Nm5fSp6gwEu2qPgDzIdgBl0#card:id=5
 
 Wireframe of childnotfound.tw/index.html / ET
-![Wireframe](https://trello-attachments.s3.amazonaws.com/50b967f4ac1f2a021800b3d5/50be3f5b7361f911710088ac/b27f4e9d4e1aa4bc1f1ccae239f7f394/childnotfound.tw.png)
+* https://docs.google.com/file/d/0B0NsS2a-Qx8ZTVhpa3NjSUZxMUU/edit?usp=sharing
 
 Visual Design / Lingxibai
-![Logo](https://picasaweb.google.com/lh/photo/fp2fQFlrJfQtWFEOLBPq8dMTjNZETYmyPJy0liipFm0?feat=directlink)
+![Logo](https://lh5.googleusercontent.com/-Kp2pQ74wCT0/UT7Zc6aDJuI/AAAAAAAAIyw/mCl-t8irszU/s800/logo1_on_blue.jpg)
 ![Home Page](https://lh4.googleusercontent.com/-DreYW8nOqBM/UT7ZcXXQRAI/AAAAAAAAIy0/0CEgNP7iLEo/s1440/HP-2.jpg)
-![404 Page](https://picasaweb.google.com/lh/photo/drpf2b_Gch9aXsyGYBeJPtMTjNZETYmyPJy0liipFm0?feat=directlink)
+![404 Page](https://lh6.googleusercontent.com/-itdxGzmHN34/UT7Zcex2pFI/AAAAAAAAIy4/iCSzV2aa75A/s1024/demo%2520page.jpg)
 
 # We are working on
 
