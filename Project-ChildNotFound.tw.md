@@ -32,6 +32,9 @@ Visual Design / Lingxibai
 Trello board
 * https://trello.com/404missingchildren
 
+Google Docs
+* https://docs.google.com/folder/d/0B_3qQfGSzCo4aXBadEViX3psMEk/edit?usp=sharing
+
 # About this project
 
 Project Name
