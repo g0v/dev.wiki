@@ -10,19 +10,29 @@
 
 # What we have done
 
-Github / Ash
+Github + domain + server / Ash (a.k.a hSATAC) @ hackath0n
 * https://github.com/childnotfound
+* http://childnotfound.tw/
 
-Demo page （目前僅 404 內嵌頁面，預計加入部落格側邊欄內嵌頁面） / ddio
+Main Page ver 01 / linmic + lingxibai @ hackath1n
+* http://linode.cooplex.cc/notfound/
+
+Main Page ver 02 / ctlin (a.k.a. cactis) @ hackath2n
+* http://404page.airfont.com/
+
+404 page Demo / ddio @ hackath0n
 * http://childnotfound.tw/404
 
-將資料匯入 fusion table, 將資料產生cards與地圖定位 / Tim
+404 Page / ctlin (a.k.a. cactis) + lingxibai @ hackath2n
+* http://404page.airfont.com/404
+
+將資料匯入 fusion table, 將資料產生cards與地圖定位 / Tim @ hackath1n
 * https://www.google.com/fusiontables/data?docid=1GQZncTnbkzgJ8tM-Nm5fSp6gwEu2qPgDzIdgBl0#card:id=5
 
-Wireframe of childnotfound.tw/index.html / ET
+Wireframe of childnotfound.tw/index.html / ET @ hackath1n
 * https://docs.google.com/file/d/0B0NsS2a-Qx8ZTVhpa3NjSUZxMUU/edit?usp=sharing
 
-Visual Design / Lingxibai
+Visual Design / Lingxibai @ hackath1n
 ![Logo](https://lh5.googleusercontent.com/-Kp2pQ74wCT0/UT7Zc6aDJuI/AAAAAAAAIyw/mCl-t8irszU/s800/logo1_on_blue.jpg)
 ![Home Page](https://lh4.googleusercontent.com/-DreYW8nOqBM/UT7ZcXXQRAI/AAAAAAAAIy0/0CEgNP7iLEo/s1440/HP-2.jpg)
 ![404 Page](https://lh6.googleusercontent.com/-itdxGzmHN34/UT7Zcex2pFI/AAAAAAAAIy4/iCSzV2aa75A/s1024/demo%2520page.jpg)
@@ -44,21 +54,18 @@ Advisor
 * 中央研究院資訊科學研究所蕭景燈博士
 
 Members
-* Ash Wu (Team Leader)
-http://twitter.com/hSATAC
-http://facebook.com/hSATAC
+* Ash Wu (Team Leader) http://twitter.com/hSATAC http://facebook.com/hSATAC
 * Tim Chen (back end programmer)
 * Chrisliuqq (back end programmer)
 * ddio (front end programmer)
-* Linmic (front end programmer) 
+* Linmic (front/back end programmer) 
 * timdream (front end programmer) https://twitter.com/timdream
-* Lingxibai (visual designer)
-lingxibai@gmail.com
+* ctlin (front/back end programmer)
+* Lingxibai (visual designer) lingxibai at gmail.com
 * Mindos Cheng (coordinator)
 * Ivy Hsu (兒福聯盟許組長)
 * Yuting Lin (兒福聯盟社工)
-* ETBlue (project manager)
-http://twitter.com/ETBlue
+* ETBlue (project manager) http://twitter.com/ETBlue
 
 Inspired by
 * http://notfound.org/
