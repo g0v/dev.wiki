@@ -66,4 +66,4 @@ http://webchat.freenode.net/?channels=g0v.tw
 ### 別人在 IRC 上面聊了什麼？
 
 我們製作了一個簡單的 log 機器人，會把 IRC 上的訊息記錄下來。如果想知道今天大家聊了什麼，可以點這邊：  
-http://logbot.owo.tw:5000/channel/g0v.tw/today
+http://logbot.g0v.tw/channel/g0v.tw/today
