@@ -131,6 +131,12 @@ http://webchat.freenode.net/?channels=g0v.tw
 
 [[http://i.imgur.com/pbcdtVv.jpg]]
 
+如果您使用的是其他服務，可以直接在輸入框中輸入：
+
+/msg NickServ Identify <PASSWORD>
+
+輸入完畢以後，就可以確認您是帳戶所有人了。如果不是，Freenode將在一定時間後強迫您改暱稱。
+
 ### 在 IRC 上打的文字出現亂碼怎麼辦
 
 用 Web 版應該不會遇到這個問題。
