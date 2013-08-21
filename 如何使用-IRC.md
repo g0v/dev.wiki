@@ -14,6 +14,40 @@ IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天
 
 irccloud 是 irc 的網路服務，用瀏覽器連到 irccloud 網站、加入 #g0v.tw 頻道後，即使電腦關機他也會繼續幫你掛網，收離線訊息，下次打開 irccloud 網頁時再把離線訊息丟給妳。irccloud 的帳號目前採邀請制，請先上 irc 向其他人打聲招呼索取邀請信。
 
+首先，打開irccloud的首頁，右上方可以輸入帳號密碼開始登入。
+
+[[http://i.imgur.com/8SxQiPn.jpg]]
+
+
+#### 如何加入頻道
+
+第一次登入，應該會看到一個IRC頻道。但這是irccloud自己的IRC伺服器，要進入#g0v.tw頻道，要先連線到 #g0v.tw 所在的IRC伺服器：Freenode。
+
+點選右邊的「Add a Network」
+
+[[http://i.imgur.com/jKwCkFq.jpg]]
+
+接著填寫Freenode伺服器的連線資料。如果你希望一進去就連到 #g0v.tw 的頻道，可以在下面先填上頻道的名稱
+
+[[http://i.imgur.com/AWAF5ou.jpg]]
+
+這時候右邊應該就會出現 #g0v.tw 的頻道了。如果沒有出現，那麼就點Freenode字樣旁邊的「+」
+
+[[http://i.imgur.com/ALa115b.jpg]]
+
+接著在彈出的窗口中填入頻道名稱，如「#g0v.tw」
+
+[[http://i.imgur.com/sW1DBVc.jpg]]
+
+點選「OK」以後，就可以連入頻道，參加討論了。
+
+
+#### 如何和其他人互動
+
+點選右半邊的ID列表，可以看到選單，裏面可以看到選項。解說如下：
+
+[[http://i.imgur.com/tJ0R3s6.jpg]]
+
 ### Freenode 的 webchat
 
 Freenode 站有提供方便的 Web 介面，不用裝別的軟體就可以使用。您可以用以下連結登入 #g0v.tw 聊天頻道：  
@@ -64,6 +98,38 @@ http://webchat.freenode.net/?channels=g0v.tw
 `/me 去睡了。`  
 就會顯示成：  
 `* MindosCheng 去睡了。`
+
+### 如何註冊自己的帳號
+
+在點選右邊的Freenode頻道，選取底下的輸入框：
+
+[[http://i.imgur.com/4hdSkTz.jpg]]
+
+然後在輸入框中輸入：
+
+/msg nickserv register <PASSWORD> <E-MAIL>
+
+[[http://i.imgur.com/ygftW0z.jpg]]
+
+接著你會在email中收到Freenode所寄來的信，裏面會有一串命令，長的像這樣
+
+/msg nickserv verify rigister <ID> <CODE>
+
+請把他複製貼到輸入框中
+
+[[http://i.imgur.com/SBTbbOp.jpg]]
+
+如果看到這張圖，就代表註冊完畢。以後別人要是沒有經過認証，不能使用這個帳戶。
+
+[[http://i.imgur.com/rYD9Y3L.jpg]]
+
+接著，在Freenode頻道的畫面中，點選上面的「Identify Nickname」
+
+[[http://i.imgur.com/pbcdtVv.jpg]]
+
+在彈出的窗口中填入剛剛註冊時的密碼，點選「Set password and identify」，就可以認証帳戶了。
+
+[[http://i.imgur.com/pbcdtVv.jpg]]
 
 ### 在 IRC 上打的文字出現亂碼怎麼辦
 
