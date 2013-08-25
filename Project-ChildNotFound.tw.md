@@ -10,21 +10,19 @@
 
 # What we have done
 
-Github + domain + server / Ash (a.k.a hSATAC) @ hackath0n
-* https://github.com/childnotfound
-* http://childnotfound.tw/
+網站上線 / ctlin (a.k.a. cactis) + yuting + 失蹤兒少資料管理中心
+* 上線網址 http://404page.missingkids.org.tw/
+* 專案簡介下載 http://www.missingkids.org.tw/chinese/download_files_go.php?file_id=30
+* 專案介紹 eDM 下載 http://www.missingkids.org.tw/chinese/download_files_go.php?file_id=29
 
-Main Page ver 01 / linmic + lingxibai @ hackath1n
-* http://linode.cooplex.cc/notfound/
+404 Page / ctlin (a.k.a. cactis) + lingxibai @ hackath2n
+* http://404page.airfont.com/404
 
 Main Page ver 02 / ctlin (a.k.a. cactis) @ hackath2n
 * http://404page.airfont.com/
 
-404 page Demo / ddio @ hackath0n
-* http://childnotfound.tw/404
-
-404 Page / ctlin (a.k.a. cactis) + lingxibai @ hackath2n
-* http://404page.airfont.com/404
+Main Page ver 01 / linmic + lingxibai @ hackath1n
+* http://linode.cooplex.cc/notfound/
 
 將資料匯入 fusion table, 將資料產生cards與地圖定位 / Tim @ hackath1n
 * https://www.google.com/fusiontables/data?docid=1GQZncTnbkzgJ8tM-Nm5fSp6gwEu2qPgDzIdgBl0#card:id=5
@@ -37,7 +35,14 @@ Visual Design / Lingxibai @ hackath1n
 ![Home Page](https://lh4.googleusercontent.com/-DreYW8nOqBM/UT7ZcXXQRAI/AAAAAAAAIy0/0CEgNP7iLEo/s1440/HP-2.jpg)
 ![404 Page](https://lh6.googleusercontent.com/-itdxGzmHN34/UT7Zcex2pFI/AAAAAAAAIy4/iCSzV2aa75A/s1024/demo%2520page.jpg)
 
-# We are working on
+Github + domain + server / Ash (a.k.a hSATAC) @ hackath0n
+* https://github.com/childnotfound
+* http://childnotfound.tw/
+
+404 page Demo / ddio @ hackath0n
+* http://childnotfound.tw/404
+
+# We've been working on
 
 Trello board
 * https://trello.com/404missingchildren
