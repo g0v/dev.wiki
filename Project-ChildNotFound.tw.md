@@ -42,7 +42,7 @@ Github + domain + server / Ash (a.k.a hSATAC) @ hackath0n
 404 page Demo / ddio @ hackath0n
 * http://childnotfound.tw/404
 
-# We've been working on
+# We'd been working on
 
 Trello board
 * https://trello.com/404missingchildren
