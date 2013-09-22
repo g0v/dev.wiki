@@ -62,7 +62,8 @@ g0v 是非常分散式的團體，主要是使用IRC來溝通。請加入 freeno
   - http://webchat.freenode.net/?channels=g0v.tw
   - 為了可以和這些參加活動的人同時交流問題，強烈建議一定要學習使用 IRC。在 IRC 上，可以簡單的和大家討論意見，也可以在上面找幫手，或是參與大家的討論。
   - 相關連結：
-    + https://github.com/g0v/dev/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-IRC
+    + [如何使用 IRC](%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-IRC)
+    + [如何建立自已的 IRC 頻道](%E5%A6%82%E4%BD%95%E5%BB%BA%E7%AB%8B%E8%87%AA%E5%B7%B2%E7%9A%84-IRC-%E9%A0%BB%E9%81%93)
 
 ###專案管理、事項追蹤：
 * trello
