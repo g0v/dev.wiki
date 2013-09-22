@@ -61,3 +61,19 @@
 
 配合上面的 `/mode` 指令，可以讓他再也不能加入這個頻道。
 
+補充說明
+------------------
+
+一般目前大家都是在freenode(irc.freenode.net)建立頻道。
+freenode提供了兩隻robot，chanserv跟nickserv，chanserv負責頻道的權限管理，而nickserv負責使用者的管理。
+可以/msg chanserv help 列出可以用的指令(nickserv也適用)
+通常管理者和一般使用者的差異在管理頻道的權限(operation channel)簡稱op，op又分成幾種情況
+
+1.sop (super operator)
+  頻道的註冊者，擁有操作頻道所有權限，包括踢人。
+2.aop (auto operator)
+  頻道註冊者信任的共同管理者，擁有部分權限，和第三個的差異在於，離開頻道後再進入還是能擁有管理權限。
+3.op
+  普通管理者，可能一旦離開頻道就失去op。
+  
+
