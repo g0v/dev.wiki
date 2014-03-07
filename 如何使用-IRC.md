@@ -10,6 +10,10 @@ IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天
 
 ## 如何進入 IRC（web 版本）
 
+### 使用 g0v 架設的 Kiwi Web IRC 平台
+
+[g0v Web IRC](http://hack.g0v.tw/irc) 是一個使用 Kiwi IRC 架設的網頁版 IRC，可直接進入 g0v 頻道與大家聊天。
+
 ### irccloud 的掛網服務
 
 irccloud 是 irc 的網路服務，用瀏覽器連到 irccloud 網站、加入 #g0v.tw 頻道後，即使電腦關機他也會繼續幫你掛網，收離線訊息，下次打開 irccloud 網頁時再把離線訊息丟給妳。irccloud 的帳號目前採邀請制，請先上 irc 向其他人打聲招呼索取邀請信。
