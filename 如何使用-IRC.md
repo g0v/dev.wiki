@@ -1,6 +1,6 @@
 ## 什麼是 IRC
 
-IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天方式，類似M群或是聊天室這種群體聊天方式。網路上有許多的 IRC 伺服器，如 Freenode、Rizon 等。g0v.tw 選擇使用 Freenode （網址：irc.freenode.net）作為頻道所在的伺服器。我們在 Freenode 上開了一個頻道，頻道名稱是 `#g0v.tw`。
+IRC 是 Internet Relay Chat 的縮寫。IRC 是一種透過網路的即時聊天方式，類似M群或是聊天室這種群體聊天方式。網路上有許多的 IRC 伺服器，如 Freenode、Rizon 等。g0v.tw 選擇使用 Freenode （網址：chat.freenode.net）作為頻道所在的伺服器。我們在 Freenode 上開了一個頻道，頻道名稱是 `#g0v.tw`。
 
 
 ## 為什麼要用 IRC
